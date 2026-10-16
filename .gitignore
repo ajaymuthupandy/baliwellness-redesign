@@ -42,3 +42,6 @@ next-env.d.ts
 
 # original (pre-upscale) images, see scripts/upscale-images.mjs
 /.image-originals
+
+.vercel
+.env*
