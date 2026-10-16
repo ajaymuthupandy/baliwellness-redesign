@@ -1,0 +1,421 @@
+##### retreat-centers Retreat Centers & Venues - Bali Wellness Retreat & Yoga Travel | Visit our fine selection of venues where to host retreats. We provide the largest online resource dedicated, exclusively to retreat centers in Bali.
+--- sec 0  imgs: 2018/08/IMG_6220-werb-site-HERO.jpg cards: 0
+   h1 Still want to explore more retreat centers ? 
+--- sec 1  imgs: 2017/04/background4.jpg cards: 0
+   h2 Still, Want to Explore more Retreat Centers? 
+   p We invite you to visit more venues from other corners of Bali, listed below. 
+   p View properties tucked away in peaceful settings in the mountains; to those bordering the coastal waters or even boutique resorts offering a 
+   p We offer basic packages for the retreat leader to create a memorable journey while relieving the retreat leader of the tedious and time-cons 
+   p Our primary focus is to create an environment where people have the opportunity to share and engage. 
+   h2 So tell us….in what type of setting would you like your retreat venue to be in? 
+--- sec 2  imgs: 2017/10/IMG_5139b-web-site-retreat-venues-home.jpg cards: 0
+   a Peaceful Settings ->#PeacefullSettings
+   a Near the Sea ->#Neartothesea
+   a A Breath of Luxury ->#breathofluxury
+   h5 Peaceful Settings 
+--- sec 3  imgs: 2025/11/IMG_8774-b-copy-small-HERO-2-web-HOME-PAGE.jpg, 2022/11/DSC_7581-web-ps.jpg, 2022/11/IMG_6099-web-tiny-ps.jpg cards: 12
+   h2 Retreat Venues in Peaceful Settings 
+   h4 Sawah Visi Boutique Resort ->/retreat-centers/sawah-visi-boutique-resort-tabanan/
+   h4 Tetap Alami in East Bali ->/retreat-centers/tetap-alami-east-bali/
+   h4 Nature Stays in North Bali ->/retreat-centers/nature-stays-in-north-bali/
+   h4 Kemewahan Mountain View Resort ->/retreat-centers/kemewahan-mountain-view-resort-bali/
+   h4 Sacred Mountain Retreat Center 
+   h4 Spiritual Mountain Resort in East Bali ->/retreat-centers/spiritual-mountain-resort-in-east-bali-yoga/
+   h4 Spiritual Retreat Center in South Bali ->/retreat-centers/spiritual-retreat-center-in-south-bali/
+   h4 Bali Silent Mountain Retreat ->/retreat-centers/bali-silent-mountain-yoga-meditation/
+   h4 Hutan Hujan Retreat Center ->/retreat-centers/hutan-hujan-retreat-center-in-west-bali
+   h4 Paddy Field Cottages in West Bali ->/retreat-centers/paddyfield-cottages-retreat-in-bali/
+   h4 Tabanan Mountain Resort ->/retreat-centers/tabanan-mountain-resort-bali-yoga/
+   h4 Mountain Breeze Cottages ->/retreat-centers/mountain-breeze-cottages-bali-yoga/
+--- sec 4 Neartothesea imgs: 2017/10/IMG_6999-web-site-retreat-venue-home.jpg cards: 0
+   h2 Near the sea 
+--- sec 5  imgs: 2022/11/HERO-Image-of-Bay-View-Resor-Tiny-PS.jpg, 2022/11/DSC_3908-web-tiny-ps.jpg, 2022/11/IMG_3833-web-tiny-ps.jpg cards: 21
+   h2 Retreat Venues near the Sea 
+   h4 Bay View Resort in North Bali ->/retreat-centers/bay-view-resort-bali-yoga/
+   h4 Sea view Resort on the East Coast ->/retreat-centers/seaview-resort-east-bali-yoga/
+   h4 Sea Breeze Bungalows in East Bali ->/retreat-centers/sea-breeze-bungalows-in-east-bali-yoga/
+   h4 Matahari Boutique Retreat Center ->/retreat-centers/matahari-boutique-retreat-center-north-bali/
+   h4 Pusat Retreat in North Bali ->/retreat-centers/pusat-retreat-north-bali/
+   h4 Pantai Timur Cabanas in East Bali ->/retreat-centers/pantai-timur-cabanas-east-bali
+   h4 Villa 7 Chakras near Canggu ->/retreat-centers/villa-7-chakras-in-bali-yoga/
+   h4 Bungalow Villas in Canggu ->/retreat-centers/bungalow-villas-in-canggu-yoga-bali/
+   h4 Nirvana Biru Resort ->/retreat-centers/nirvana-biru-resort-north-bali-venue-yoga/
+   h4 Angin Laut Resort in East Bali ->/retreat-centers/beachfront-angin-laut-resort-east-bali-yoga-retreats/
+   h4 Beachfront Cottages East Bali ->/retreat-centers/beachfront-cottages-east-bali-yoga/
+   h4 Nusa Island Retreat Center ->/retreat-centers/nusa-island-retreat-center/
+   h4 Seafront Resort in West Bali ->/retreat-centers/seafront-resort-in-west-bali-yoga/
+   h4 Bali National Park Resort ->/retreat-centers/bali-national-park-resort-yoga/
+   h4 Yoga and Surf Bungalows in West Bali ->/retreat-centers/yoga-surf-bungalows-in-west-bali/
+   h4 Seaside Wellness Resort ->/retreat-centers/seaside-wellness-resort-bali-yoga/
+   h4 Traditional Balinese Resort ->/retreat-centers/traditional-balinese-resort-near-gianyar
+   h4 Villa Magnifique in East Bali ->/retreat-centers/villa-magnifique-yoga/
+   h4 Tepi Laut Villas North Bali ->/retreat-centers/tepi-laut-villas-in-north-bali-retreat-center/
+   h4 Bali Seaside Retreat Center ->/coming-soon/
+   h4 Bali Sea View Retreat Center ->/coming-soon/
+--- sec 6  imgs: 2017/10/DSCF0031-web-site-retreat-venues-home.jpg cards: 0
+   h2 A BREATH OF LUXURY 
+--- sec 7  imgs: 2018/09/Soulshine-Villa-in-Seminyak-HOME-PROPERTIES-web.jpg, 2022/11/DSC_2969-web-tiny-ps.jpg, 2017/10/Luxury-Villa-in-Tabanan-13-web-site-retreat-venues-Home-b.jpg cards: 3
+   h2 Retreat Venues with a Breath of Luxury 
+   h4 Soul Shine Villa in Seminyak ->/retreat-venues/soulshine-villa-seminyak
+   h4 Villa Serenity in East Bali ->/retreat-venues/villa-serenity-in-east-bali-for-yoga/
+   h4 Luxury Seafront Villa in Tabanan ->/coming-soon/
+   a Take Me Back to Retreat Centers in Ubud ->/retreat-venues/#inandaroundubud
+   h2 The possibilities are endless 
+##### excursions Excursions and Activities for Retreats in Bali | We have taken the more popular sights in Bali and have blended these activities with a mix of healing and/or spiritual rituals for Wellness & Yoga Retreats.
+--- sec 0  imgs: 2017/06/DSC_5772-hero.jpg, 2017/06/IMG_7316-2000hero.jpg, 2017/06/IMG_2612-hero.jpg cards: 0
+   h1 We offer amazing excursions for unforgettable experiences ->http://baliwellnessretreat.com/all-about-us/contact-us/
+   a Let’s start exploring ->http://baliwellnessretreat.com/all-about-us/contact-us/
+   h2 Discover the incredible landscapes that Bali has to offer ->http://baliwellnessretreat.com/all-about-us/contact-us/
+   a Let’s start exploring ->http://baliwellnessretreat.com/all-about-us/contact-us/
+   h2 Some of these activities will take you into the heart of the local culture ->http://baliwellnessretreat.com/all-about-us/contact-us/
+   a Let’s start exploring ->http://baliwellnessretreat.com/all-about-us/contact-us/
+   h2 Combining Spirituality and tradition for a perfect blend! ->http://baliwellnessretreat.com/all-about-us/contact-us/
+   a Let’s start exploring ->http://baliwellnessretreat.com/all-about-us/contact-us/
+   h2 Come and discover Bali through some of our specialized activities for your wellness retreats! ->http://baliwellnessretreat.com/all-about-us/contact-us/
+   a Let’s start exploring ->http://baliwellnessretreat.com/all-about-us/contact-us/
+--- sec 1  imgs:  cards: 0
+   h2 Exploring Around Bali 
+   p While traveling, taking an interest of learning and exploring the local culture, allows the traveler to deepen their experience while abroad 
+   p Some of the ventures we offer include: Visit of the Temples, Purification Rituals with a Balinese Priest, Visit to Organic Farms, Learning a 
+   p These experiences are ways to witness the diverse ways of life practiced through years of local traditions. 
+   p Other general excursions available are: Bike Tours, Water Rafting, Jeep Tours, horse riding, Denpasar City Tour, Dolphin Watching Tour, Bali 
+--- sec 2  imgs: 2017/06/IMG_6856-Background-1-web.jpg cards: 0
+   p “To Travel is to Live….” 
+--- sec 3  imgs: 2017/06/homepage-7.jpg, 2017/06/homepage-8.jpg, 2017/06/homepage-9.jpg cards: 20
+   p Traditional Balinese Experiences 
+   h2 The Balinese Water Purification Ceremony ->https://baliwellnessretreat.com/the-balinese-water-purification-ceremony/
+   h2 Balinese Flower Ceremony ->https://baliwellnessretreat.com/excursions-activities/balinese-flower-ceremony/
+   h2 Bali Life is an Offering: Private Screening ->https://baliwellnessretreat.com/excursions-activities/bali-life-is-an-offering-privatescreening/
+   h2 Agni Hotri Fire Ceremony ->https://baliwellnessretreat.com/excursions-activities/agni-hotra-fire-ceremony-for-bali-yoga-retreats/
+   h2 Melukat - The Purification Ceremony ->https://baliwellnessretreat.com/excursions-activities/melukat-the-purification-ceremony-bali/
+   h2 Havanam Fire Ceremony ->https://baliwellnessretreat.com/excursions-activities/havanam-fire-ceremony-for-bali-yoga-retreats/
+   p Excursions In and Around Bali 
+   h4 Exploring in and around Candidasa ->https://baliwellnessretreat.com/excursions-activities/exploring-candidasa-for-bali-yoga-retreats/
+   h4 Exploring in and around Sidemen ->https://baliwellnessretreat.com/excursions-activities/exploring-sidemen-for-bali-yoga-retreats/
+   h4 Exploring in and around Lovina ->https://baliwellnessretreat.com/excursions-activities/exploring-lovina-for-bali-yoga-retreats/
+   h4 Exploring in and around Buleleng ->https://baliwellnessretreat.com/excursions-activities/exploring-buleleng-bali-yoga-retreats/
+   h4 Exploring in and around Sanur ->https://baliwellnessretreat.com/excursions-activities/exploring-sanur-for-bali-yoga-retreats/
+   h4 Exploring in and around North West Bali ->https://baliwellnessretreat.com/excursions-activities/exploring-nw-bali-for-yoga-retreats/
+   h4 Exploring in and around Ubud ->https://baliwellnessretreat.com/excursions-activities/exploring-ubud-for-bali-yoga-retreats/
+   h4 Exploring in and around Tabanan ->https://baliwellnessretreat.com/excursions-activities/exploring-tabanan-for-bali-yoga-retreats/
+   p Workshops for Groups 
+   p Group Sessions 
+   h6 Your Face Never Lies ->https://baliwellnessretreat.com/excursions-activities/your-face-never-lies/
+   h3 Healthy Cooking Classes ->https://baliwellnessretreat.com/excursions-activities/healthy-cooking-class/
+   h3 Kirtan for Retreats ->https://baliwellnessretreat.com/excursions-activities/kirtan-in-bali-for-yoga-retreats/
+   h3 Sound Therapy for Retreats ->https://baliwellnessretreat.com/excursions-activities/sound-therapy-for-retreats-in-bali/
+   p Unique Experiences 
+   h4 Mountain Trekking in the Rice fields 
+   h4 Day at the Beach in Uluwatu ->https://baliwellnessretreat.com/excursions-activities/day-at-the-beach-at-uluwatu/
+--- sec 4  imgs: 2017/06/TESTIMONIAL-EXCURSIONS-IMG_7597-web.jpg cards: 0
+   h3 Testimonials 
+   p I want to thank you for coordinating our adventures with our group. The purification ceremony and the volcano were highlights! 
+   p Thank you! thank you! 
+   p Retreat Leader, California 
+   p Back in USA, I wanted to say thanks for the amazing tours in Bali, I really enjoyed my trip. I will remember this trip always and will recom 
+   p Florida 
+   p Thank you for everything! The girls and I enjoyed our time in Bali & all the great excursions you planned for us. 
+   p Australia, Yoga Teacher at Fire Dragon Yoga in New York, USA 
+   p Once again thank you very much for organizing the visit with the healer which allowed a very profound experience. The session with the heale 
+   p Me and my mum we loved to connect with you and from the time you, my mum and me met everything was just in the flow and filled with passion  
+   p Thank you for having the courage and doing what you do… far away from the often traveled mainstream. Those who are ready will enjoy the expe 
+   p France ~ Monaco ~ Austria & the World 
+   p We both wanted to take a moment to write you our sincerest thanks for organizing this ‘trip of a lifetime’ for us. Everyone had a wonderful  
+   p With love and gratitude 
+   p Yoga Center Winnipeg 
+##### about All about Bali Wellness Retreat & Yoga Travel - Our Team | Bali Wellness Retreat & Yoga Travel was original conceived as Body and Mind Retreats. Since then, we have gone through a lot of changes. Meet our new team!!
+--- sec 0  imgs: 2017/04/hero-aboutus.jpg cards: 0
+   h1 All About Us 
+--- sec 1  imgs: 2017/04/background4.jpg cards: 0
+   h2 All About Us 
+   p Bali Wellness Retreat was originally founded as Body and Mind Retreats.It was conceptualized by the inspiration of our own personal growth a 
+   p Our combined years of experience within the hospitality and events coordinating field provide you with a professional service. 
+   h2 Why Us? 
+   p With 30 years of experience under our belt in the hospitality sector and close to a decade in the wellness market, we know all about the log 
+   p We have personally visited or stayed at each and every venue listed on our site; have developed a relationship with either the owners or man 
+   p This saves the retreat leader a lot of leg work and from needing to fly over to Bali to personally do an on-site inspection while assisting  
+   p Our on-ground team is composed of locals from the island of Bali, that will coordinate the back end of the activities needed by the retreat  
+   p We put all of our efforts into making it easier for the retreat leader to coordinate their retreat in Bali, so they may focus on the well-be 
+--- sec 2  imgs: 2017/06/Surfing-Map-of-Bali.jpg, 2017/07/Surfing-Map-of-Bali2.jpg cards: 0
+--- sec 3  imgs: 2017/04/background4.jpg cards: 0
+   h2 Why Bali? 
+   p Also known as ‘The Island of the Gods’ or ‘The Island of a thousand temples’, Bali is a perfect location to provide you with the proper ingr 
+   p With the abundant spiritual practices by the Balinese and the natural landscapes that fill the island, Bali gives the support to focus on on 
+--- sec 4 candidasa imgs: 2017/06/DSCF5275web2.jpg, 2022/08/IMG20200301125747-web-export.jpg, 2019/03/Jewel-Indonesia-Retreat-Planner-Coordinator-web.jpg cards: 0
+   h6 Andrea 
+   p Andrea started working in leisure/corporate travel and events planning while living in Paris in the late 1980s. She was blessed with the opp 
+   p She moves back to the USA in the late 1990s, where she met a Buddhist Monk that inspired great changes in her life. 
+   p After living a shift towards consciousness, she decided to Let Go of what was considered her Comfort Zone and decided to travel around the w 
+   p In living the result of this lifestyle transformation, she shifted her skills to align with her experience. At that moment, she conceptualiz 
+   p Today, her talents have expanded to Latin America with her first project there, www.ColombiaYogaTravel.com & with more to come…… ->https://www.ColombiaYogaTravel.com
+   h4 Sari 
+   p One of the first faces that you may encounter upon landing, is Sari. 
+   p Born and raised in Bali, Sari is there to assist you in creating that perfect retreat by putting her extensive hotel skills into action, so  
+   p From arrival to departure, she is there to help and support! 
+   p Bringing a large group retreat to Bali? No problem.When things get busier, her sister Ani joins the team! 
+   h4 The Jewel Indonesia Team 
+   p Wayan is a Balinese with more than 20 years of experience in the travel and hospitality industry. 
+   p He has worked with companies such as Biwa Tours, Marintur, Bali Go Tours and is the sales representative of Smaragd Reizen in Holland. 
+   p After Andrea and Wayan met, he decided to create Jewel Indonesia which provides unique travel experiences & excursion in Bali and beyond. 
+   p Together they offer their talents in creating memorable experiences while visiting the Island of the Gods, Bali. 
+   p These activities may also be added to your retreat in Bali! 
+   h2 Jack's Bali Adventure Team 
+   p When creating experiences full of adventure, having a team that supports the group is a vital ingredient. 
+   p After working many years with the cruise lines across the world, Jack decided to come back to his native village and start offering tours. 
+   p He and his team are key players for some of our amazing excursions. 
+   h2 Web-designers 
+   p We would like to thank Akhil and Max for the endless hours that they put into assisting us in re-creating our website! 
+   p Thanks to these guys, we are now mobile friendly! 
+--- sec 5  imgs:  cards: 0
+##### testimonials Testimonials - Bali Wellness Retreat & Yoga Travel | Here are some testimonials from the lovely people who have trusted our team in guiding them in creating a successful retreat in Bali!
+--- sec 0  imgs: 2017/06/HERO-IMG_2755-Contact-Usb.jpg cards: 0
+   h1 Testimonials 
+--- sec 1  imgs: 2017/04/background6.jpg cards: 0
+   h2 Testimonials 
+   p Bali Wellness Retreat has gone through some shifts and changes, since it was originally conceived as Body and Mind Retreats. As the original 
+   p Here are some comments from the lovely people who have trusted our team in the present and in the past in guiding them to experience the opt 
+   p We thank you all for having the courage to have faith in us! 
+   p We were a group of twenty, spending a week at the Candidasa Resort for a combination of learning workshops, local experiences, and a general 
+   p The Bali Wellness Retreat Team were good listeners, focusing always on how they might be able to exceed our hopes and expectations from ince 
+   p They were demonstrably competent in everything from local knowledge, advice on activities, door-to-door transport, venue options, and many o 
+   p The Team are ambassadors to the magnificence of Bali, and best-in-class hospitality professionals; they don’t just run events, they enable l 
+   p Andy 
+   p Provider, ACAST Singapore 
+   p I am beyond grateful for the support that we received from Bali Wellness Retreat in organizing our three-week retreat in Bali. 
+   p The Bali Wellness Retreat team made sure that all of the details were managed beautifully so that our retreat staff could concentrate on tea 
+   p The water purification ritual and the fire ceremony were beautiful and powerful. 
+   p The logistics of traveling with a group of 18 throughout Bali went very smoothly. 
+   p Everyone had a wonderful, sacred time. We couldn’t have done it without Bali Wellness Retreats. 
+   p I’m looking forward to planning retreats with them for many years to come. 
+   p I can not recommend them highly enough. 
+   p Roger 
+   p Music and Movement Educator, Sacred Arts Holistic Center in Cleveland, Ohio USA 
+   p And Jack was easy to work with as well. Again, thank you for making Bali wonderful and I wish you the best of luck in Bali and with your exp 
+   p Sarah 
+   p Staff Photojournalist, @ The Washington Post 
+   p Rachel 
+   p Personal Freedom Coach , USA 
+   p Many thanks, Tara 
+   p Eliyah Manager & Practitioner, Australia 
+   p I and my wife together want to thank you for all the help you provided us in making our trip to Bali a huge success. We were extremely happy 
+   p The hotel was great. I have to say they really put up a great birthday setting for my wife. From the room decorations to the dinner at the r 
+   p You guys put me up in the run for husband of the year. LOL ? 
+   p So again, thanks for your help Bali Wellness Retreat and I hope some day I can return the favor if you are ever in my side of the world. 
+   p Big hug from us, 
+   p Giovanni and Tatiana 
+   p Virginia, USA 
+   p Till another time. Blessings, .love and light. 
+   p Jen 
+   p Arizona, USA 
+   p They patiently and skillfully helped us choose the venues and excursions to meet our vision of the yoga holiday we wanted to offer! 
+   p Upon arrival the service exceeded our expectations. The accommodations and meals were outstanding. We attended two very powerful events: a w 
+   p Other highlights included rafting, a day at white beach, and walking tours through rice fields, the jungle and a local village! 
+   p All in all it was a trip of a lifetime. We would definitely recommend Bali Wellness Retreat & Yoga Travel to anyone planning a yoga/ wellnes 
+   p With great appreciation 
+   p Yoga Centre Winnipeg, Canada 
+   p Thank you so much. I would definitely use your services again to help me plan future retreats. Thanks again. 
+   p Australia 
+   p Our retreat specialized in Therapeutic & Restorative yoga. Bali Wellness made sure we had everything we needed at our resort. 
+   p The tours they planned for us where excellent. The guides where knowledgeable and fun. All of my students where very pleased about their acc 
+   p Exhale Yoga Studio, Cranbrook, B.C. Canada 
+   p Jivamukti Yoga Teacher, Founder of Swan River Yoga in New Orleans, Yoga Teacher Training Director, New Orleans 
+   p Thanks For everything Bali Wellness Retreat! 
+   p 200 & 300 hours Yoga Teacher Trainings, Canada 
+   p From the start, they worked closely with me to ensure I selected the most appropriate venue for my group, making numerous invaluable suggest 
+   p As part of our package with Bali Wellness Retreat, my group and I participated in a private and very moving water purification ceremony foll 
+   p I highly recommend Bali Wellness Retreat if you are looking to host a retreat in Bali and need someone on the ground to pave the way – my re 
+   p Retreat | Recreate, Melbourne, Australia 
+   p New Orleans, USA 
+   p The Valley View Cottages and Villa near Ubud was beautiful and the staff were very extremely accommodating and helpful with all the particip 
+   p The cooking class very informative and the participants really benefited a lot from it. The Lunch and the Kombucha drink that was given to t 
+   p Once again thank you for all your help and hope to work with you again in the future. 
+   p Ohm Santih Yoga Studio, Singapore 
+   p The session with the Balinese healer was very enriching and brought everything into my awareness again that is essential for me to move on t 
+   p Those who are ready will enjoy the experience you offer as they are meant to open up, enrich and lift up their experience of themselves and  
+   p Vegan Lifestyle Educator & Motivational Speaker / Founder of VEGAN.SUPER.YACHT™ / Creator of the BOUNCE-CAMP™ Holistic Fitness Lifestyle Cot 
+   p Miami, Florida, USA 
+   p New Zealand & Florida, USA 
+   p When I met the director, Andrea and advised her as to my hopes of finding true authentic healing experiences that were diverse, local and pr 
+   p My yoga students constantly commented that this trip became a gem because of all of the adventures we went on after our early morning yoga,  
+   p You will rest at ease in trust, creativity and high quality. It was one of the best retreats I have ever offered or been on because of findi 
+   p Jivamukti Yoga Teacher, Founder of Swan River Yoga in New Orleans, Yoga Teacher Training Director 
+   p Australia 
+   p A three-hour consultation with her was a complete learning experience. She checked everything, hair, finger nails, skin, eyes, even a recoun 
+   p Islas Galápagos – Ecuador 
+   p Like many others in NY, I was very tired and without any energy, feeling completely ‘burned out’. So I decided to leave New York City and sp 
+   p I chose to participate in a set of five sessions based on my description of what was going on in my life and what I was hoping to accomplish 
+   p I learned to be more compassionate towards myself and how to let go of feelings of fear, confusion or self-punishment. After our first sessi 
+   p These sessions helped me to take control of my thoughts, my energy, and my life. Today, I practice the exercises I learned every morning. I  
+   p Australia 
+   p In combining her expertise as an events coordinator, a passion for wellness, she has shared her experience with others by assisting them to  
+   p In her perseverance to continue with her intentions and beliefs, she has re-created Body and Mind Retreats as Bali Wellness Retreat. 
+   p After several years of having a close interaction and relationship with the services that she provides, we are proud of our collaboration wi 
+   p We are also very proud of the many collaborations we have created together and will continue to do so.” 
+   p Founder, Down to Earth Bali 
+   p We were pleasantly surprised with the highly detailed level of organization, and with the blessing ceremony itself. Every little detail was  
+   p Peru/Dubai 
+   p Manama, Bahrain 
+   p There are so many choices and options that people are suggesting to do, so at the beginning I was a little bit lost to find by myself toward 
+   p I met with Body and Mind retreats, in person and I explain to them what I was looking for. They were able to completely understand my needs  
+   p It was an amazing experience. I spend 3 hours concentrating on my body, my story, myself….the facilitator guided in a very interesting and s 
+   p It was very personal, very deep, very intense…..I had the session 3 days ago and I now feel completely better, better with myself, better in 
+   p Guadeloupe 
+   p Guadeloupe 
+   p Australia 
+   p I would be very happy in recommending your services in future to anyone needing similar guidance as myself. I really enjoyed the Spiritual H 
+   p Ireland 
+   p I want to express my great satisfaction with the services provided by Body & Mind Retreats to our company. They helped us to organize a spir 
+   p Employee, Dayubindu - China 
+   p Sending love to a fabulous team! Thank you for all the loving support and energy you are putting into helping True Retreats with Vanessa Jea 
+   p you are fabulous, we highly recommend you and your services; you certainly go above and beyond to co-create the perfect retreat. 
+   p Namaste xxx 
+   p Director of EarthQuest Institute - Australia 
+   p I had the very fortunate opportunity of meeting Body and Mind Retreats while traveling in Bali this past August. Their in-depth knowledge of 
+   p They were able to guide my travels allowing me to see parts of Bali that most don’t. In addition, they orchestrated my own personal cleanse  
+   p New York, USA 
+   p As a company that puts on multiple personal development and meditation seminars every year, we decided we wanted to try something a little d 
+   p Luckily for us, Body and Mind Retreats reached out prior to that and offered their assistance if needed. We quickly reached out to them and, 
+   p Before we knew it, with their meticulous eye and attention to detail, we also had a lovely itinerary with various cultural excursions planne 
+   p Andrea IS professional, have excellent taste, will bend over backwards to fulfill any and all requests, and understand how to create an even 
+   p Employee, Morter Institute & HealthCenter - USA 
+   p Thank you so much for contributing to such a wonderful experience that I know will stay with me forever 🙂 
+   p Everything was so smooth and well thought out. I know how challenging planning a trip can be….I can’t even imagine what went on behind the s 
+   p Unfortunately or fortunately, I have no constructive criticism for you…I thought it was all perfect. 
+   p USA 
+##### contact Let's start co-creating your retreat in Bali! | Are you ready to take that leap of faith in sharing with others a life changing retreat in Bali? Contact us so we can start co-creating!
+--- sec 0  imgs: 2022/11/HERO-for-CONTACT-web.jpg cards: 0
+   h1 Contact Us 
+--- sec 1  imgs: 2017/07/yogaLogoBanner.png cards: 0
+   p DMC Office 
+   p Putra Sari Abadi Tour and Travel 
+   p Perum. Multi Permai 
+   p Badung-Bali 
+   p US Sales Office 
+   p Coming soon 
+   p Latin America Sales Office 
+   p Bogota, Colombia 
+   p For more details, please e-mail us at info@baliwellnessretreat.com ->mailto:info@baliwellnessretreat.com
+   p Are you ready to take that leap of faith in sharing with others a life-changing and personal journey in Bali? 
+   p Contact us and fill out the questionnaire below, so we can start co-creating. 
+   p Not only do we have an array of stunning venues surrounded by breathtaking scenery, but our team can also assist in scheduling transfers and 
+   p Allow us to coordinate meals and make sure all dietary needs are taken care of. 
+   p Or simply e-mail us at: info@BaliWellnessRetreat.comwith your plans so that we may co-envision your group retreat and collaborate together! 
+   p Your Name (required) 
+   p Your Email (required) 
+   p Country 
+   p Website 
+   p Type of Group —Please choose an option—YogaYTTMeditationLife CoachingOther 
+   p Price Range —Please choose an option—BudgetMid-range5-star 
+   p Dates for your Retreat Start Date &nbsp&nbsp End Date &nbsp&nbsp&nbsp 
+   p Preference of location in Bali —Please choose an option—Near the seaNear the actionNear UbudIn the mountainsSomewhere peaceful and full of Z 
+   p Estimated Number of Participants 
+   p Dietary Preference for Meals —Please choose an option—Local FoodVegetarianSuper HealthyNon-Vegetarian 
+   p Meals —Please choose an option—Full BoardHalf Board 
+   p Include Excursions —Please choose an option—YesNoNot sure, need more details 
+   p Share more about what you envision 
+##### terms Terms and Conditions | Booking of any of the programs or services in this website means a full acceptance of these General Terms and Conditions.
+--- sec 0  imgs: 2017/06/indian-book-1154591-terms-and-conditions-web.jpg cards: 0
+   h1 Terms & Conditions 
+--- sec 1  imgs: 2017/04/background4.jpg cards: 0
+   h2 Terms and Conditions 
+   p Contract Conditions 
+   p Booking of any of the programs or services in this website means a full acceptance of these General Conditions that automatically will be in 
+   p Organization 
+   p The technical organization of these trips is provided by Wellness Retreats lnc. in collaboration with PT. Putra Sari Abadi located at Perum. 
+   p Website 
+   p Wellness Retreats, Inc may unilaterally change without notice, whenever it deems appropriate, the structure and Website design, as well as m 
+   p Content of the Website 
+   p It is not allowed the reproduction, distribution or modification of text, photographs or any graphics and sound files without express writte 
+   p Prices 
+   p Prices are quoted in USD$ or in Indonesian Rupiahs IDR. The package price does not include: plane ticket, visas, airport taxes, and / or ent 
+   p The price may be increased for the following reasons: 
+   p -A strong fluctuation of the currency (USD$ – Rupiah) 
+   p -An unexpected increase or imposition of new taxes 
+   p -A sharp increase in fuel prices 
+   p -The availability on room category offered in the programs 
+   p Prices are not guaranteed until the total amount of the invoice has been paid for in full and issued, and are subject to change at any time  
+   p Wellness Retreats, Inc. reserves the right to review the prices of the programs offered up to 20 days before the arrival of participants to  
+   p Ground Transportation 
+   p Transport and excursions are made in private vehicles with air conditioning except in those programs which by its nature is not possible and 
+   p All programs include transportation between airports and hotels in air-conditioned vehicle without necessarily being assisted by local Engli 
+   p At the end of Ramadan holiday and some Hindu ceremonies, traffic increases considerably around the island and it might influence the schedul 
+   p Hotels 
+   p To ensure the hotel spaces and rooms, reservations must be made at least one month in advance with all the possible specifications (type of  
+   p Some hotels may require a cash deposit or the number of credit card at the time of registration; this amount will be refunded when leaving t 
+   p The beds in triple rooms in some hotels are limited to a mattress with no bed or collapsible bed. 
+   p Guides 
+   p The guides include in our visits and programs in Bali are English-speaking. If you wish to have a guide that speaks a different language you 
+   p Luggage 
+   p Wellness Retreats, Inc. is not responsible for any loss or damage during travel or transportation. 
+   p Reservations and confirmations 
+   p Reservations must be conducted by email accompanying the same as many data as possible. Customer name (as presented in the passport), arriva 
+   p To book a program, hotel and other services a deposit of 30% of the total amount must be done unless certain supplier requests a different a 
+   p Wellness Retreats, Inc. will send by email the confirmation no later than three days before the arrival of guests. 
+   p Cancellations and Refunds 
+   p In the event of cancellation by the client of a program or services previously engaged shall be paid as a penalty the following amounts: 
+   p A. 30% of the total amount if the cancellation occurs between 90 and 45 days before arrival. 
+   p B. 75% between 45 and 31 days before arrival. 
+   p C. 100% 30 days prior to arrival, no-shows or late arrivals. 
+   p Unless stated otherwise. 
+   p These amounts will be deducted from the deposit paid and the customer will pay the cancellation costs if there was any (like non-refundable  
+   p Regardless of these penalties, Wellness Retreats, Inc. may require payment of managing costs and cancellation fees applied by tourism accred 
+   p In the case of reimbursement costs for international transfer will be paid by the customer. 
+   p When the cancellation causes that the group falls below the minimum number of people required, Wellness Retreats, Inc. may charge the client 
+   p Once the program has commenced the no use or enjoyment of certain services previously contracted as excursions, therapies, consultations, me 
+   p In the event that a cancellation causes the annulment of the contracted services that were subject to a minimum number of participants, the  
+   p There is no obligation to indemnify under the following circumstances: 
+   p 1. When the cancellation is due to that the number of people registered for the program is lower than required, and so it is notified by mai 
+   p 2. When the program is canceled, except in cases of overbooking, if it is for act of God, meaning such circumstances are beyond the party co 
+   p The Company as an intermediary and Wellness Retreats, Inc. only acts as an intermediary between the Client and the Suppliers, and accordingl 
+   p Wellness Retreats, Inc. does not accept liability to the Traveler for any actions, errors or omissions of the Suppliers and/or their agents, 
+   p Any right of recourse the Client may have, will be solely against the Suppliers. 
+   p Documentations 
+   p All visitors, without exception, must have their documentation in order, remaining under their own responsibility for any problems or inconv 
+   p Wellness Retreats, Inc. do not act as lawyers, and nothing said by Wellness Retreat s, Inc. should be interpreted as legal advice concerning 
+   p In case of loss of documentation and vouchers, the replacement of these by Wellness Retreats, Inc. will have a cost of $50. 
+   p Specific Conditions 
+   p Some activities due to specific characteristics such as diving, cruising and trekking, have special conditions. We have additional informati 
+   p Payment Policy 
+   p -30% of the total amount should be paid at the time of confirming availability of services required, and 70% remaining 45 days before the ar 
+   p Payments will be made by bank transfer. 
+   p If any payments are made by Visa or Master Card there will be an increase of 3% on the price of the program and if any payments are made by  
+   p Insurance 
+   p Contracted programs do not include health, medical evacuation or repatriation insurance. We recommend our clients to obtain before departure 
+   p We recommend purchasing optional insurance that covers the totality of possible cancellation fees. Prices varies depending on the price of t 
+   p Disclaimer 
+   p Wellness Retreats, Inc. acts as an agent for hotels and other services provided, so Wellness Retreats, Inc. is not responsible for any loss, 
+   p Wellness Retreats, Inc. do not assume the costs of cancellations or delays of flights, trains and boats for breakdowns, strikes, controls by 
+   p In case of a delay in departures or returns of any means of transport attributable to strikes, weather conditions, technical problems or an  
+   p Wellness Retreats, Inc. reserves the right to alter the order of the path of any itinerary, planned hotels, transportation and other service 
+   p In the case that, once the program has already begun, Wellness Retreats, Inc. can not provide an important part of the contracted services,  
+   p Wellness Retreats, Inc. declines to accept any responsibility for the services provided by other agents, hotels or activities contracted by  
+   p The delay, schedule changes and flight cancellations are common place in Indonesia. For this reason it is important the group’s flexibility  
+   p Risk 
+   p Wellness Retreats, Inc. understands that when client participate in programs focused on hiking or trekking, rafting and diving sports, the c 
+   p Claims 
+   p The user must immediately inform the supplier of services and within the next 48 hours to the organizer of any incidence to make the proper  
+   p Validity 
+   p From 1 January 2022 to December 31, 2050 
+   p Wellness Retreats, Inc. 
+   p 9420 West Flagler Street 
+   p Miami, Fl 33174 
+   p PT. Putra Sari Abadi 
+   p Perum. Multi Permai Sading 
+   p Bali, Indonesia 
+   p License no : 556.3/00005.11/KPPT 
+   p E-mail: info@BaliWellnessRetreat.com 
+   p www.BaliWellnessRetreat.com 
+##### insurance Travel Insurance - Bali Wellness Retreat & Yoga Travel | While traveling, things can happen, such as: connecting flights may get canceled; family emergencies; last minute cancellations or even accidents.
+--- sec 0  imgs: 2022/11/Travel-Insurance.jpg cards: 0
+   h1 Travel Insurance 
+--- sec 1  imgs: 2017/04/background4.jpg cards: 0
+   h2 Travel Insurance 
+   p We, at Bali Wellness Retreat, believe in foreseeing the problems before they happen. 
+   p As much as we prefer to focus on the positive, we remain realistic of the possibilities and try to take precautions. 
+   p While traveling, things can happen, such as: connecting flights may get canceled; lost or delayed luggage; family emergencies; last-minute c 
+   p We have also witnessed how costs can quickly rise if some sort of health care is needed while traveling abroad. 
+   p We have also felt the relief of being covered financially through Travel Insurance in moments of distress. 
+   p Even though we cannot force anyone to consider buying Travel Insurance, we HIGHLY recommend it. 
+   p There are several companies out there and we have tried a few. If your current insurance plan back at home does not cover your travel needs, 
+   p We do suggest reading the policy and purchase the plan that fits your needs best. 
+--- sec 2  imgs: 2018/08/Travel-Insurance-2.jpg, 2018/08/Travel-Insurance-3.jpg, 2018/08/Travel-Insurance-4.jpg cards: 0

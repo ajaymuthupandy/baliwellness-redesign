@@ -1,0 +1,425 @@
+{
+  "home": [
+    {
+      "heading": "Some of our most popular venues to host a retreat",
+      "cards": [
+        {
+          "title": "Tetap Alami in East Bali",
+          "href": "/retreat-centers/tetap-alami-east-bali/",
+          "img": "/images/home/DSC_7581-web-ps.jpg"
+        },
+        {
+          "title": "Sawah Visi Boutique Resort",
+          "href": "/retreat-centers/sawah-visi-boutique-resort-tabanan/",
+          "img": "/images/home/IMG_8774-b-copy-small-HERO-2-web-HOME-PAGE.jpg"
+        },
+        {
+          "title": "Villa VaSatat near Ubud",
+          "href": "/retreat-venues/villa-vasatat-ubud-retreat-center/",
+          "img": "/images/home/DSC_6573-B-web-tiny.jpg"
+        }
+      ]
+    }
+  ],
+  "retreatVenues": [
+    {
+      "heading": "Retreat Venues In & Around Ubud",
+      "cards": [
+        {
+          "title": "Pondok Ubud Pusat",
+          "href": "/retreat-venues/pondok-ubud-pusat",
+          "img": "/images/listing/DSC_6491-web-tiny-ps.jpg"
+        },
+        {
+          "title": "Surga Ubud Retreat Center",
+          "href": "/retreat-venues/surga-ubud-retreat-center",
+          "img": "/images/listing/DSC_6473-web-tiny-ps.jpg"
+        },
+        {
+          "title": "Tenang Resort Ubud",
+          "href": "/retreat-venues/tenang-resort-ubud-yoga/",
+          "img": "/images/listing/IMG_1518-web-tiny-ps.jpg"
+        },
+        {
+          "title": "Coconut Suites near Ubud",
+          "href": "/retreat-venues/coconut-suites-yoga-ubud/",
+          "img": "/images/listing/DSC_2384-web-tiny-ps.jpg"
+        },
+        {
+          "title": "Villa VaSatat Ubud",
+          "href": "/retreat-venues/villa-vasatat-ubud-retreat-center/",
+          "img": "/images/home/DSC_6573-B-web-tiny.jpg"
+        },
+        {
+          "title": "Sawah Resort in Ubud",
+          "href": "/retreat-venues/sawah-resort-ubud-retreats",
+          "img": "/images/listing/IMG_1439-web-tiny-ps.jpg"
+        },
+        {
+          "title": "Rain Forest Views Resort near Ubud",
+          "href": "/retreat-venues/rain-forest-view-resort-ubud/",
+          "img": "/images/listing/DSC_5571-website-tiny-ps.jpg"
+        },
+        {
+          "title": "Kedidi Ubud Retreat Resort",
+          "href": "/retreat-venues/kedidi-ubud-retreat-resort",
+          "img": "/images/listing/IMG_0424-web-tiny-ps.jpg"
+        },
+        {
+          "title": "Temple View Resort near Ubud",
+          "href": "/retreat-venues/temple-view-resort-ubud-yoga/",
+          "img": "/images/listing/IMG_9305-WEB-tiny-ps-1.jpg"
+        },
+        {
+          "title": "Annupuri Ubud Villa Retreat",
+          "href": "/retreat-venues/annupuri-ubud-villas-retreat/",
+          "img": "/images/listing/DSC_7107-web-tiny-ps.jpg"
+        },
+        {
+          "title": "Mountain Wellness Resort near Ubud",
+          "href": "/retreat-venues/mountain-wellness-resort-bali-yoga/",
+          "img": "/images/listing/DSC_6780-Mountain-Wellness-Resort-near-Ubud-web-site-retreat-venues-HOME-b.jpg"
+        },
+        {
+          "title": "Mountain View Retreat north of Ubud",
+          "href": "/retreat-venues/mountain-view-retreat-north-of-ubud-yoga-center-bali/",
+          "img": "/images/listing/IMG_3564-web-tiny-ps.jpg"
+        },
+        {
+          "title": "Desa Yoga Bumi Ubud",
+          "href": "/retreat-venues/desa-yoga-bumi-ubud",
+          "img": "/images/listing/IMG_2390-web-TINY.jpg"
+        },
+        {
+          "title": "Swara Hari Resort near Ubud",
+          "href": "/retreat-venues/swara-hari-resort-near-ubud/",
+          "img": "/images/listing/IMG_0456-WEB-TINY.jpg"
+        },
+        {
+          "title": "Riverside Cottages near Ubud",
+          "href": "/retreat-venues/river-side-cottages-near-ubud/",
+          "img": "/images/listing/DSC_6119-web-site-retreat-venues-river-side-cottages-ubud.jpg"
+        },
+        {
+          "title": "Resort Ubud Yang Khas",
+          "href": "/retreat-venues/resort-ubud-yang-khas",
+          "img": "/images/listing/IMG_0019-web-tiny-ps.jpg"
+        },
+        {
+          "title": "Payangan Ubud Resort",
+          "href": "/retreat-venues/payangan-ubud",
+          "img": "/images/listing/IMG_2576-wen-tiny-ps.jpg"
+        },
+        {
+          "title": "Soham Retreat Center near Ubud",
+          "href": "/retreat-venues/soham-retreat-center-ubud-bali",
+          "img": "/images/listing/IMG_6078-Retreat-Venue-Home-page-web.jpg"
+        }
+      ]
+    }
+  ],
+  "retreatCenters": [
+    {
+      "heading": "Retreat Venues in Peaceful Settings",
+      "cards": [
+        {
+          "title": "Sawah Visi Boutique Resort",
+          "href": "/retreat-centers/sawah-visi-boutique-resort-tabanan/",
+          "img": "/images/home/IMG_8774-b-copy-small-HERO-2-web-HOME-PAGE.jpg"
+        },
+        {
+          "title": "Tetap Alami in East Bali",
+          "href": "/retreat-centers/tetap-alami-east-bali/",
+          "img": "/images/home/DSC_7581-web-ps.jpg"
+        },
+        {
+          "title": "Nature Stays in North Bali",
+          "href": "/retreat-centers/nature-stays-in-north-bali/",
+          "img": "/images/listing/IMG_6099-web-tiny-ps.jpg"
+        },
+        {
+          "title": "Kemewahan Mountain View Resort",
+          "href": "/retreat-centers/kemewahan-mountain-view-resort-bali/",
+          "img": "/images/listing/HERO-DSC_6662-web-ps.jpg"
+        },
+        {
+          "title": "Sacred Mountain Retreat Center",
+          "href": null,
+          "img": "/images/listing/DSC_6205-secred-mountin-web-site-retreat-venues-home-b.jpg"
+        },
+        {
+          "title": "Spiritual Mountain Resort in East Bali",
+          "href": "/retreat-centers/spiritual-mountain-resort-in-east-bali-yoga/",
+          "img": "/images/listing/Spiritual-Mountain-Resort-in-East-Bali-6-web-site-retreat-venues-home.jpg"
+        },
+        {
+          "title": "Spiritual Retreat Center in South Bali",
+          "href": "/retreat-centers/spiritual-retreat-center-in-south-bali/",
+          "img": "/images/listing/IMG_8766-Spiritual-Retreat-Center-in-South-Bali-web-site-retreat-venues-home-page-b.jpg"
+        },
+        {
+          "title": "Bali Silent Mountain Retreat",
+          "href": "/retreat-centers/bali-silent-mountain-yoga-meditation/",
+          "img": "/images/listing/DSC_4612-Bali-Silent-Mountain-Retreat-web-site-retreat-venues-HOME-b.jpg"
+        },
+        {
+          "title": "Hutan Hujan Retreat Center",
+          "href": "/retreat-centers/hutan-hujan-retreat-center-in-west-bali",
+          "img": "/images/listing/DSC_9169-web-HERO-TINY.jpg"
+        },
+        {
+          "title": "Paddy Field Cottages in West Bali",
+          "href": "/retreat-centers/paddyfield-cottages-retreat-in-bali/",
+          "img": "/images/listing/DSC_6758small-web-site-retreat-venues-home.jpg"
+        },
+        {
+          "title": "Tabanan Mountain Resort",
+          "href": "/retreat-centers/tabanan-mountain-resort-bali-yoga/",
+          "img": "/images/listing/DSC_6602-web-site-retreat-venues-home-b.jpg"
+        },
+        {
+          "title": "Mountain Breeze Cottages",
+          "href": "/retreat-centers/mountain-breeze-cottages-bali-yoga/",
+          "img": "/images/listing/DSC_4698b-web-site-retreat-venues-home-b.jpg"
+        }
+      ]
+    },
+    {
+      "heading": "Retreat Venues near the Sea",
+      "cards": [
+        {
+          "title": "Bay View Resort in North Bali",
+          "href": "/retreat-centers/bay-view-resort-bali-yoga/",
+          "img": "/images/listing/HERO-Image-of-Bay-View-Resor-Tiny-PS.jpg"
+        },
+        {
+          "title": "Sea view Resort on the East Coast",
+          "href": "/retreat-centers/seaview-resort-east-bali-yoga/",
+          "img": "/images/listing/DSC_3908-web-tiny-ps.jpg"
+        },
+        {
+          "title": "Sea Breeze Bungalows in East Bali",
+          "href": "/retreat-centers/sea-breeze-bungalows-in-east-bali-yoga/",
+          "img": "/images/listing/IMG_3833-web-tiny-ps.jpg"
+        },
+        {
+          "title": "Matahari Boutique Retreat Center",
+          "href": "/retreat-centers/matahari-boutique-retreat-center-north-bali/",
+          "img": "/images/listing/DSC_6438-MAIN-RETREAT-CENTERS-PAGE-Matahari-Boutique-Resort-North-Bali-web-site.jpg"
+        },
+        {
+          "title": "Pusat Retreat in North Bali",
+          "href": "/retreat-centers/pusat-retreat-north-bali/",
+          "img": "/images/listing/DSC_6910-tiny-website.jpg"
+        },
+        {
+          "title": "Pantai Timur Cabanas in East Bali",
+          "href": "/retreat-centers/pantai-timur-cabanas-east-bali",
+          "img": "/images/listing/IMG_6259-web-HERO-TINY.jpg"
+        },
+        {
+          "title": "Villa 7 Chakras near Canggu",
+          "href": "/retreat-centers/villa-7-chakras-in-bali-yoga/",
+          "img": "/images/listing/DSC_3390-web-tiny-ps.jpg"
+        },
+        {
+          "title": "Bungalow Villas in Canggu",
+          "href": "/retreat-centers/bungalow-villas-in-canggu-yoga-bali/",
+          "img": "/images/listing/Bungalow-Villas-in-Canggu-web-site-retreat-venues-HOME-b.jpg"
+        },
+        {
+          "title": "Nirvana Biru Resort",
+          "href": "/retreat-centers/nirvana-biru-resort-north-bali-venue-yoga/",
+          "img": "/images/listing/Nirvana-Biru-Bali-Wellness-Retreat-web-tiny.jpg"
+        },
+        {
+          "title": "Angin Laut Resort in East Bali",
+          "href": "/retreat-centers/beachfront-angin-laut-resort-east-bali-yoga-retreats/",
+          "img": "/images/listing/IMG_5868-ICON-SMALL-Angin-Laut-Resort-website.jpg"
+        },
+        {
+          "title": "Beachfront Cottages East Bali",
+          "href": "/retreat-centers/beachfront-cottages-east-bali-yoga/",
+          "img": "/images/listing/IMG_4169-web-tiny-ps.jpg"
+        },
+        {
+          "title": "Nusa Island Retreat Center",
+          "href": "/retreat-centers/nusa-island-retreat-center/",
+          "img": "/images/listing/IMG_4947-web-tiny-ps.jpg"
+        },
+        {
+          "title": "Seafront Resort in West Bali",
+          "href": "/retreat-centers/seafront-resort-in-west-bali-yoga/",
+          "img": "/images/listing/DSC_8514-web-tiny-ps.jpg"
+        },
+        {
+          "title": "Bali National Park Resort",
+          "href": "/retreat-centers/bali-national-park-resort-yoga/",
+          "img": "/images/listing/Bali-National-Resort-web-site-retreat-venues-home-b.jpg"
+        },
+        {
+          "title": "Yoga and Surf Bungalows in West Bali",
+          "href": "/retreat-centers/yoga-surf-bungalows-in-west-bali/",
+          "img": "/images/listing/IMG_7534-web-tiny-ps.jpg"
+        },
+        {
+          "title": "Seaside Wellness Resort",
+          "href": "/retreat-centers/seaside-wellness-resort-bali-yoga/",
+          "img": "/images/listing/DSCF0722-web-tiny-ps.jpg"
+        },
+        {
+          "title": "Traditional Balinese Resort",
+          "href": "/retreat-centers/traditional-balinese-resort-near-gianyar",
+          "img": "/images/listing/IMG_0746-web-tiny-ps.jpg"
+        },
+        {
+          "title": "Villa Magnifique in East Bali",
+          "href": "/retreat-centers/villa-magnifique-yoga/",
+          "img": "/images/listing/DSC_0558-web-tiny-ps.jpg"
+        },
+        {
+          "title": "Tepi Laut Villas North Bali",
+          "href": "/retreat-centers/tepi-laut-villas-in-north-bali-retreat-center/",
+          "img": "/images/listing/DSC_3877-B-tiny-web.jpg"
+        },
+        {
+          "title": "Bali Seaside Retreat Center",
+          "href": "/coming-soon/",
+          "img": "/images/listing/DSC_7153-Tiny-HERO-web.jpg"
+        },
+        {
+          "title": "Bali Sea View Retreat Center",
+          "href": "/coming-soon/",
+          "img": "/images/listing/IMG_0914c-b-Tiny-HERO-web.jpg"
+        }
+      ]
+    },
+    {
+      "heading": "Retreat Venues with a Breath of Luxury",
+      "cards": [
+        {
+          "title": "Soul Shine Villa in Seminyak",
+          "href": "/retreat-venues/soulshine-villa-seminyak",
+          "img": "/images/listing/Soulshine-Villa-in-Seminyak-HOME-PROPERTIES-web.jpg"
+        },
+        {
+          "title": "Villa Serenity in East Bali",
+          "href": "/retreat-venues/villa-serenity-in-east-bali-for-yoga/",
+          "img": "/images/listing/DSC_2969-web-tiny-ps.jpg"
+        },
+        {
+          "title": "Luxury Seafront Villa in Tabanan",
+          "href": "/coming-soon/",
+          "img": "/images/listing/Luxury-Villa-in-Tabanan-13-web-site-retreat-venues-Home-b.jpg"
+        }
+      ]
+    }
+  ],
+  "excursions": [
+    {
+      "heading": "The Balinese Water Purification Ceremony",
+      "cards": [
+        {
+          "title": "The Balinese Water Purification Ceremony",
+          "href": "/the-balinese-water-purification-ceremony/",
+          "img": "/images/listing/homepage-7.jpg"
+        },
+        {
+          "title": "Balinese Flower Ceremony",
+          "href": "/excursions-activities/balinese-flower-ceremony/",
+          "img": "/images/listing/homepage-8.jpg"
+        },
+        {
+          "title": "Bali Life is an Offering: Private Screening",
+          "href": "/excursions-activities/bali-life-is-an-offering-privatescreening/",
+          "img": "/images/listing/homepage-9.jpg"
+        },
+        {
+          "title": "Agni Hotri Fire Ceremony",
+          "href": "/excursions-activities/agni-hotra-fire-ceremony-for-bali-yoga-retreats/",
+          "img": "/images/listing/homepage-10.jpg"
+        },
+        {
+          "title": "Melukat - The Purification Ceremony",
+          "href": "/excursions-activities/melukat-the-purification-ceremony-bali/",
+          "img": "/images/listing/Mangku-Purification-Ceremony-Small-HERO.jpg"
+        },
+        {
+          "title": "Havanam Fire Ceremony",
+          "href": "/excursions-activities/havanam-fire-ceremony-for-bali-yoga-retreats/",
+          "img": "/images/listing/homepage-12.jpg"
+        },
+        {
+          "title": "Exploring in and around Candidasa",
+          "href": "/excursions-activities/exploring-candidasa-for-bali-yoga-retreats/",
+          "img": "/images/listing/DSC_0538-web-tiny.jpg"
+        },
+        {
+          "title": "Exploring in and around Sidemen",
+          "href": "/excursions-activities/exploring-sidemen-for-bali-yoga-retreats/",
+          "img": "/images/listing/DSC_7563-Tiny.jpg"
+        },
+        {
+          "title": "Exploring in and around Lovina",
+          "href": "/excursions-activities/exploring-lovina-for-bali-yoga-retreats/",
+          "img": "/images/listing/IMG_9359-Tiny.jpg"
+        },
+        {
+          "title": "Exploring in and around Buleleng",
+          "href": "/excursions-activities/exploring-buleleng-bali-yoga-retreats/",
+          "img": "/images/listing/homepage-2.jpg"
+        },
+        {
+          "title": "Exploring in and around Sanur",
+          "href": "/excursions-activities/exploring-sanur-for-bali-yoga-retreats/",
+          "img": "/images/listing/homepage-3.jpg"
+        },
+        {
+          "title": "Exploring in and around North West Bali",
+          "href": "/excursions-activities/exploring-nw-bali-for-yoga-retreats/",
+          "img": "/images/listing/homepage-4.jpg"
+        },
+        {
+          "title": "Exploring in and around Ubud",
+          "href": "/excursions-activities/exploring-ubud-for-bali-yoga-retreats/",
+          "img": "/images/listing/homepage-5.jpg"
+        },
+        {
+          "title": "Exploring in and around Tabanan",
+          "href": "/excursions-activities/exploring-tabanan-for-bali-yoga-retreats/",
+          "img": "/images/listing/Jatih-Luwih-Bali-Excursion-Icon.jpg"
+        },
+        {
+          "title": "Your Face Never Lies",
+          "href": "/excursions-activities/your-face-never-lies/",
+          "img": "/images/listing/homepage-13.jpg"
+        },
+        {
+          "title": "Healthy Cooking Classes",
+          "href": "/excursions-activities/healthy-cooking-class/",
+          "img": "/images/listing/homepage-14.jpg"
+        },
+        {
+          "title": "Kirtan for Retreats",
+          "href": "/excursions-activities/kirtan-in-bali-for-yoga-retreats/",
+          "img": "/images/listing/homepage-15.jpg"
+        },
+        {
+          "title": "Sound Therapy for Retreats",
+          "href": "/excursions-activities/sound-therapy-for-retreats-in-bali/",
+          "img": "/images/listing/homepage-16.jpg"
+        },
+        {
+          "title": "Mountain Trekking in the Rice fields",
+          "href": null,
+          "img": null
+        },
+        {
+          "title": "Day at the Beach in Uluwatu",
+          "href": "/excursions-activities/day-at-the-beach-at-uluwatu/",
+          "img": "/images/listing/homepage-18.jpg"
+        }
+      ]
+    }
+  ]
+}

@@ -1,103 +1,91 @@
 import Image from "next/image";
+import HeroSlider from "@/components/HeroSlider";
+import Section, { SectionTitle } from "@/components/Section";
+import Button from "@/components/Button";
+import CardGrid from "@/components/CardGrid";
+import SettingTiles from "@/components/SettingTiles";
+import Faq from "@/components/Faq";
+import { TestimonialGrid } from "@/components/Testimonials";
+import { FeatureList, Steps } from "@/components/TextBlocks";
+import { Counter, Reveal, Stagger, StaggerItem, WordReveal } from "@/components/motion";
+import { GENERAL_FAQ, HOME, HOME_MORE, HOME_TESTIMONIALS } from "@/lib/copy";
+import { listings } from "@/lib/content";
+import { CONTACT_HREF } from "@/lib/site";
 
 export default function Home() {
-  return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
+  const popular = listings.home[0];
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+  return (
+    <>
+      <HeroSlider slides={HOME.slides} />
+
+      {/* Intro: framed portrait image beside the copy and counting stats, inside the page container. */}
+      <section className="bg-mist py-10 md:py-14">
+        <div className="mx-auto grid max-w-7xl items-center gap-8 px-4 sm:px-6 lg:grid-cols-[5fr_7fr] lg:gap-14">
+        <Reveal className="relative aspect-[4/3] overflow-hidden lg:aspect-[4/5]">
+          <Image src={HOME.intro.image} alt="Retreat group in Bali" fill sizes="(min-width: 1024px) 40vw, 100vw" className="object-cover" />
+        </Reveal>
+        <div className="flex flex-col justify-center">
+          <WordReveal as="h1" text={HOME.intro.title} className="font-display text-6xl font-bold md:text-7xl" />
+          <Reveal as="p" delay={0.15} className="mt-4 max-w-xl text-lg leading-relaxed text-ink-soft">
+            {HOME.intro.body}
+          </Reveal>
+          <Reveal delay={0.25} className="mt-7 flex flex-wrap gap-3">
+            <Button href="/retreat-venues">Retreat venues</Button>
+            <Button href={CONTACT_HREF} variant="outline">
+              Contact us
+            </Button>
+          </Reveal>
+          <Stagger as="dl" className="mt-10 grid grid-cols-2 gap-px overflow-hidden bg-line sm:grid-cols-4">
+            {HOME.stats.map((s) => (
+              <StaggerItem key={s.label} className="bg-white p-4">
+                <dt className="sr-only">{s.label}</dt>
+                <dd className="font-display text-5xl font-bold leading-none text-dusk">
+                  <Counter value={s.value} />
+                </dd>
+                <dd className="mt-1 text-xs font-semibold uppercase tracking-[0.1em] text-ink-soft">{s.label}</dd>
+              </StaggerItem>
+            ))}
+          </Stagger>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
-    </div>
+        </div>
+      </section>
+
+      <Section tone="white" compact>
+        <SectionTitle title="In what setting would you like your retreat?" lead="Four corners of Bali, each with its own rhythm." className="!mb-0" small />
+      </Section>
+      <SettingTiles />
+
+      <Steps
+        title="Co-creating your retreat"
+        lead="From the first message to the farewell dinner, four simple steps — and a team that carries the details for you."
+        steps={HOME_MORE.steps}
+        small
+      />
+
+      <Section>
+        <SectionTitle
+          title="Some of our most popular venues"
+          lead="Our listed venues can be found across all of Bali"
+          small
+          action={<Button href="/retreat-venues" variant="outline">Explore more options</Button>}
+        />
+        <CardGrid cards={popular.cards} max={3} tall />
+      </Section>
+
+      <FeatureList title="Everything behind the scenes" items={HOME_MORE.care} tone="ink" small />
+
+      <Section tone="gold">
+        <SectionTitle
+          title="Blog"
+          lead="From retreat leaders who trusted us with their groups"
+          small
+          action={<Button href="/all-about-us/testimonials">Read more</Button>}
+        />
+        <TestimonialGrid items={HOME_TESTIMONIALS} />
+      </Section>
+
+      <Faq title="Good to know" lead="The questions retreat leaders ask us most. Anything else — just write." items={GENERAL_FAQ} small />
+    </>
   );
 }
